@@ -1,0 +1,20 @@
+# Сборка и CMake
+build/
+cmake-build-*/
+CMakeUserPresets.json
+.cache/
+
+# Артефакты компилятора и отладчика
+*.o
+*.obj
+*.a
+*.so
+*.out
+vgcore.*
+core
+
+# IDE и редакторы
+.vscode/
+.idea/
+*.swp
+*~
